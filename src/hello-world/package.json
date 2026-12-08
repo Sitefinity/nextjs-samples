@@ -4,16 +4,16 @@
   "license": "EULA.md",
   "private": true,
   "dependencies": {
-    "@progress/sitefinity-nextjs-sdk": "15.4.8643",
+    "@progress/sitefinity-nextjs-sdk": "15.4.8644",
     "@progress/sitefinity-widget-designers-sdk": "0.4.6",
     "bootstrap": "5.3.3",
-    "i18next": "24.2.1",
+    "i18next": "26.7.2",
     "isomorphic-dompurify": "2.26.0",
     "marked": "17.0.1",
-    "next": "16.4.2",
-    "react": "19.2.8",
-    "react-dom": "19.2.8",
-    "react-i18next": "15.4.0"
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-i18next": "17.1.13"
   },
   "devDependencies": {
     "@types/bootstrap": "5.2.10",
@@ -23,7 +23,7 @@
     "@typescript-eslint/eslint-plugin": "8.19.1",
     "@typescript-eslint/parser": "8.19.1",
     "eslint": "9.18.0",
-    "eslint-config-next": "16.4.2",
+    "eslint-config-next": "16.4.6",
     "ts-node": "10.9.2",
     "typescript": "5.7.3"
   },
@@ -36,9 +36,9 @@
   },
   "overrides": {
     "@progress/sitefinity-nextjs-sdk": {
-      "next": "16.4.2",
-      "react": "19.2.8",
-      "react-dom": "19.2.8"
+      "next": "16.4.6",
+      "react": "19.3.1",
+      "react-dom": "19.3.1"
     },
     "tinyglobby": {
       "picomatch": "4.0.4"
@@ -97,6 +97,7 @@
       "ws": "8.21.1"
     },
     "sharp": "0.35.5",
+    "source-map-js": "1.2.4",
     "eslint-plugin-import": {
       "eslint-module-utils": "2.13.0"
     }
